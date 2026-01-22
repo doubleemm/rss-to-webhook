@@ -6,6 +6,6 @@
     "crons": ["*/15 * * * *"]
   },
   "kv_namespaces": [
-    { "binding": "RSS_TRACKER", "id": "7f11b284dc6d431fb8ed40483ecff4c2" }
+    { "binding": "RSS_TRACKER", "id": "<your-kv-namespace-id>" }
   ]
 }
