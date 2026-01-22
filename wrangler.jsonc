@@ -1,0 +1,11 @@
+{
+  "name": "rss-to-webhook",
+  "main": "src/index.ts",
+  "compatibility_date": "2024-01-01",
+  "triggers": {
+    "crons": ["*/15 * * * *"]
+  },
+  "kv_namespaces": [
+    { "binding": "RSS_TRACKER", "id": "7f11b284dc6d431fb8ed40483ecff4c2" }
+  ]
+}
